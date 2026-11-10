@@ -163,8 +163,8 @@
 
     <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx. -->
     <integer-array name="config_availableColorModes">
-        <item>0</item>   <!-- COLOR_MODE_NATURAL -->
-        <item>256</item> <!-- COLOR_MODE_VENDOR  -->
+        <item>0</item>   <!-- COLOR_MODE_NATURAL: shown as Vivid (mDNIe auto), see init.exynos2100.rc -->
+        <item>256</item> <!-- COLOR_MODE_VENDOR: shown as Natural (mDNIe natural) -->
     </integer-array>
 
     <!-- Screen brightness used to dim the screen while dozing in a very low power state.

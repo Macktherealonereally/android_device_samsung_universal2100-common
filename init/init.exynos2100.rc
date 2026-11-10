@@ -1116,3 +1116,12 @@ service watchdogd /system/bin/watchdogd 10 30
     oneshot
     priority -10
     seclabel u:r:watchdogd:s0
+
+# Settings > Display > Colors. The panel ignores the framework color mode, so drive
+# Samsung's mDNIe engine instead (0 = dynamic, 1 = standard, 2 = natural, 3 = movie, 4 = auto).
+# Vivid uses COLOR_MODE_NATURAL (0), the framework default, so phones keep the look they had.
+on property:persist.sys.sf.native_mode=0
+    write /sys/class/mdnie/mdnie/mode 4
+
+on property:persist.sys.sf.native_mode=256
+    write /sys/class/mdnie/mdnie/mode 2
